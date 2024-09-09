@@ -51,3 +51,28 @@ In short, Anudesh plays a critical role in refining and improving LLMs by holdin
 * **Drive AI improvements** by providing critical insights and data that help refine LLMs for more robust and context-aware performance in Indian environments.
 
 * **Establish industry standards** for evaluating LLMs in non-Western contexts, making Indian languages and cultural nuances a priority in AI development.
+
+## Features of Anudesh
+
+Anudesh offers a range of features designed to facilitate the creation and evaluation of prompts for large language models (LLMs) in Indian contexts. 
+Two core project types and additional functionalities make it a comprehensive tool for benchmark creation:
+
+**1. Instruction-Driven Chat Type**
+* In this project type, annotators are provided with a specific instruction.
+* The annotators then submit a prompt that aligns with the given instruction.
+* This approach helps ensure that the prompt data collected is both varied and relevant to the types of queries and interactions users might have with LLMs in real-world scenarios.
+* An additional feature called ‘Hint’ is available to annotators. It provides examples and supplementary information to guide annotators in creating appropriate prompts based on the instruction.
+
+**2. Model Output Evaluation Type**
+* In this project type, annotators evaluate the model’s response to a prompt.
+* Annotators are given both the prompt and the model’s generated response.
+* They assess the quality of the response by answering a set of questions that target various evaluation criteria, such as accuracy, relevance, and cultural sensitivity.
+* This ensures a structured and thorough evaluation of LLM outputs in Indian contexts.
+
+### Additional Features
+
+**Workplace Management**: Anudesh uses a hierarchical system to organize work into organizations, workspaces, and projects, making it easy to manage large-scale prompt data collection and evaluation across different teams and tasks.
+
+**Transliteration Feature**: Anudesh simplifies input with transliteration options using IndicXlit models, supporting 20+ Indian languages. Annotators can input text in Roman characters, and the system will transliterate it into the appropriate Indian script, making the tool user-friendly for multilingual work.
+
+**Reports and Analytics**: Anudesh generates reports and analytics at various levels, including date-based summaries, helping organizations track progress and assess the quality and quantity of the work being done.
