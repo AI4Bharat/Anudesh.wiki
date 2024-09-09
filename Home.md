@@ -36,7 +36,7 @@ The key reasons for Anudesh's development are:
 
 In short, Anudesh plays a critical role in refining and improving LLMs by holding them accountable to the linguistic and cultural realities of India. This will lead to more accurate, responsive, and relevant AI interactions for millions of Indian users.
 
-##Goals
+## Goals
 
 * **Create a comprehensive benchmark** for evaluating large language models (LLMs) like ChatGPT in Indian linguistic and cultural contexts.
 
