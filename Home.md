@@ -35,3 +35,19 @@ The key reasons for Anudesh's development are:
 * **Setting Standards:** Anudesh facilitates the creation of benchmarks that can serve as industry standards for evaluating LLMs in non-Western contexts, ensuring that these models are truly global in their application.
 
 In short, Anudesh plays a critical role in refining and improving LLMs by holding them accountable to the linguistic and cultural realities of India. This will lead to more accurate, responsive, and relevant AI interactions for millions of Indian users.
+
+##Goals
+
+* **Create a comprehensive benchmark** for evaluating large language models (LLMs) like ChatGPT in Indian linguistic and cultural contexts.
+
+* **Gather diverse prompt data** across multiple Indian languages, dialects, and cultural settings to reflect the unique diversity of India.
+
+* **Evaluate the performance of LLMs** in understanding, interpreting, and responding to India-specific queries, idioms, and cultural references.
+
+* **Promote inclusivity and representation** by ensuring that LLMs are better trained and tested in underrepresented Indian languages.
+
+* **Enhance the accuracy and relevance of AI models** when applied to Indian users by identifying gaps in current LLM capabilities.
+
+* **Drive AI improvements** by providing critical insights and data that help refine LLMs for more robust and context-aware performance in Indian environments.
+
+* **Establish industry standards** for evaluating LLMs in non-Western contexts, making Indian languages and cultural nuances a priority in AI development.
