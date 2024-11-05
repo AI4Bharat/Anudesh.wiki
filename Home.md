@@ -16,7 +16,7 @@
 
 ***
 
-*[Anudesh](http://Anudesh.ai4bharat.org/)* is an open source platform to annotate Lare language models' data at scale, built with a vision to enhance digital presence of under-represented languages in India. It assists in collecting prompt data that will help create a benchmark for evaluating how well large language models like ChatGPT perform in Indian contexts. 
+*[Anudesh](http://Anudesh.ai4bharat.org/)* is an open source platform to annotate Large Language Models' (LLM) data at scale, built with a vision to enhance digital presence of under-represented languages in India. It assists in collecting prompt data that will help create a benchmark for evaluating how well large language models like ChatGPT perform in Indian contexts. 
 
 ## Why Anudesh?
 
